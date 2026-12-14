@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "VarAngel",
-  "seed": "#412F31",
+  "seed": "#4674A7",
   "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -32,7 +32,7 @@
     "chips": [
       {
         "icon": "location_on",
-        "label": "Russia, Moscow"
+        "label": "Russia. Moscow"
       },
       {
         "icon": "code",
@@ -41,19 +41,19 @@
     ]
   },
   "about": {
-    "title": "Devices",
+    "title": "About me",
     "items": [
       {
-        "icon": "window",
-        "label": "ASUS Rog Strix (WIN 11, 26H2)"
+        "icon": "person",
+        "label": "Developer and designer"
       },
       {
-        "icon": "android",
-        "label": "Nothing Phone (4) Pro / A17 (OS 5.0B)"
+        "icon": "code",
+        "label": "Mostly frontend"
       },
       {
-        "icon": "android",
-        "label": "Nothing Phone (3) Pro / A17 (OS 5.0B)"
+        "icon": "palette",
+        "label": "Into Material Design"
       }
     ]
   },
@@ -64,46 +64,33 @@
         "title": "Main",
         "items": [
           {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
             "icon": "brand:python",
             "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
           },
           {
             "icon": "brand:figma",
             "label": "Figma"
           },
           {
-            "icon": "brand:github",
-            "label": "Github"
-          }
-        ]
-      },
-      {
-        "title": "Web",
-        "items": [
-          {
-            "icon": "brand:html5",
-            "label": "HTML"
-          },
-          {
-            "icon": "brand:css",
-            "label": "CSS"
-          },
-          {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "Android",
-        "items": [
-          {
-            "icon": "brand:kotlin",
-            "label": "Kotlin"
-          },
-          {
-            "icon": "brand:flutter",
-            "label": "Flutter"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           }
         ]
       }
@@ -161,7 +148,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "filled",
+    "fill": "tonal",
     "card": true
   },
   "buttons": {
