@@ -1,5 +1,5 @@
 {
- "key": "dbb0916d",
+ "key": "4c741d4c",
  "stars": 0,
  "contributions": 2,
  "repos": 2,
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
